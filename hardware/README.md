@@ -27,7 +27,7 @@ Do not add driver, kernel, firmware, or boot changes without first confirming th
 
 ## Troubleshooting
 
-Use the [troubleshooting guide](../docs/troubleshooting.md) for confirmed issues, resolutions, and rollback steps.
+Record confirmed issues, resolutions, and rollback steps alongside the relevant hardware notes.
 
 ## References
 

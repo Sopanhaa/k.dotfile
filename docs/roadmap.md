@@ -4,7 +4,7 @@
 
 This roadmap plans the terminal, shell, font, and command-line utility setup for the target Kubuntu 26.04 LTS environment (KDE Plasma 6, Wayland).
 
-> **Status:** Planning document. Tools marked *planned* or *optional* are not installed. Installation commands below come from official documentation and must be verified on the target system before being moved into the [installation guide](installation.md).
+> **Status:** Planning document. Tools marked *planned* or *optional* are not installed. Installation commands below come from official documentation and must be verified on the target system before being recorded as validated.
 
 ## Tool status
 
@@ -73,10 +73,10 @@ Order is dependency-driven. Do not skip ahead; later tools depend on earlier one
 
 Before a tool is marked *verified*, document all four areas:
 
-- **Installation:** validated command and source added to the [installation guide](installation.md).
-- **Configuration:** file, destination path, and purpose in the [configuration guide](configuration-guide.md) (or note "no configuration required").
+- **Installation:** validated command and source recorded with the tool entry.
+- **Configuration:** file, destination path, and purpose recorded with the tool entry (or note "no configuration required").
 - **Verification:** the check command below, run and recorded with date and version.
-- **Troubleshooting:** confirmed issues recorded in the [troubleshooting guide](troubleshooting.md) using its issue template.
+- **Troubleshooting:** confirmed issues recorded with symptoms, a tested resolution, rollback steps, and official references.
 
 Planned installation sources and verification checks (from official documentation, pending verification on the target system):
 

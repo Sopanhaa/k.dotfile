@@ -31,7 +31,7 @@ Tool status and the implementation plan are tracked in the [terminal and shell r
 
 ## Installation
 
-See the [installation guide](../docs/installation.md). Installed versions, package sources, and dependencies require verification. Follow the [implementation order](../docs/roadmap.md#implementation-order) in the roadmap.
+Installed versions, package sources, and dependencies require verification. Follow the [implementation order](../docs/roadmap.md#implementation-order) in the roadmap.
 
 ## Configuration
 
@@ -39,4 +39,4 @@ Add only the smallest configuration needed to reproduce a verified setup. Docume
 
 ## Troubleshooting
 
-Record confirmed problems and solutions in the [troubleshooting guide](../docs/troubleshooting.md).
+Record confirmed problems and tested solutions alongside the relevant terminal notes.

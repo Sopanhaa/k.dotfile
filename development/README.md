@@ -11,7 +11,7 @@ No configuration files have been imported.
 
 ## Installation
 
-See the [installation guide](../docs/installation.md). The installed Git version and Docker installation method require verification.
+The installed Git version and Docker installation method require verification.
 
 ## Configuration
 
@@ -25,7 +25,7 @@ Document only verified, non-private settings. Do not commit access tokens, crede
 
 ## Troubleshooting
 
-Record confirmed development-tool issues in the [troubleshooting guide](../docs/troubleshooting.md).
+Record confirmed development-tool issues, resolutions, and rollback steps alongside the relevant notes.
 
 ## References
 

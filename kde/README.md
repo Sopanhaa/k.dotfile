@@ -11,7 +11,7 @@ No Plasma configuration files or confirmed settings are included yet.
 
 ## Installation
 
-Plasma is part of the target Kubuntu environment. Refer to the [installation guide](../docs/installation.md) before setting up a new system.
+Plasma is part of the target Kubuntu environment.
 
 ## Configuration
 
@@ -25,7 +25,7 @@ Document only settings that have been applied and verified. Do not copy an entir
 
 ## Troubleshooting
 
-Use the [troubleshooting guide](../docs/troubleshooting.md) to record confirmed issues and tested resolutions.
+Record confirmed issues and tested resolutions alongside the relevant KDE notes.
 
 ## References
 
