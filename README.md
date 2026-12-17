@@ -16,7 +16,7 @@
 
 ---
 
-## 🖥️ System
+## System
 
 | Component | Details |
 | :-- | :-- |
@@ -29,7 +29,7 @@
 
 Full hardware details: [system/hardware.md](system/hardware.md)
 
-## 📦 Applications
+## Applications
 
 | Category | Application |
 | :-- | :-- |
@@ -42,7 +42,7 @@ Full hardware details: [system/hardware.md](system/hardware.md)
 
 ---
 
-## 📸 Preview
+## Preview
 
 <p align="center"><i>Screenshots coming soon.</i></p>
 
@@ -60,7 +60,7 @@ Add screenshots to assets/screenshots/, then uncomment and adjust the paths:
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```text
 k.dotfile/
@@ -79,7 +79,7 @@ k.dotfile/
 
 ---
 
-## 📖 Documentation
+## Documentation
 
 - [Installation guide](docs/installation.md)
 - [Configuration guide](docs/configuration-guide.md)
@@ -88,7 +88,7 @@ k.dotfile/
 
 ---
 
-## 📜 License
+## License
 
 Released under the [MIT License](LICENSE).
 
