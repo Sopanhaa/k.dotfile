@@ -1,0 +1,42 @@
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Backup and conflict files
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+credentials
+credentials.*
+secrets/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.directory
+.fuse_hidden*
+.Trash-*
+
+# Editor files
+.idea/
+.vscode/
