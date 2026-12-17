@@ -18,9 +18,8 @@ Tool status and the implementation plan are tracked in the [terminal and shell r
 | Neovim | Text editor | [Neovim](https://neovim.io/doc/) |
 | LazyGit | Git terminal interface | [LazyGit](https://github.com/jesseduffield/lazygit) |
 
-Each tool has a dedicated subdirectory for its future configuration.
 
-## Planned tools (not installed)
+## Planned tools 
 
 | Tool | Purpose | Official documentation |
 | --- | --- | --- |
@@ -30,12 +29,6 @@ Each tool has a dedicated subdirectory for its future configuration.
 | ghq | Remote repository organizer | [ghq](https://github.com/x-motemen/ghq) |
 | fzf.fish | Fuzzy finder integration for Fish | [fzf.fish](https://github.com/PatrickF1/fzf.fish) |
 
-## Optional tools (under evaluation)
-
-| Tool | Purpose | Official documentation |
-| --- | --- | --- |
-| herdr | Terminal workspace manager for AI coding agents; Linux supported, see the [evaluation notes](../docs/roadmap.md#herdr-evaluation) | [herdr](https://herdr.dev/) |
-
 ## Installation
 
 See the [installation guide](../docs/installation.md). Installed versions, package sources, and dependencies require verification. Follow the [implementation order](../docs/roadmap.md#implementation-order) in the roadmap.
@@ -43,13 +36,6 @@ See the [installation guide](../docs/installation.md). Installed versions, packa
 ## Configuration
 
 Add only the smallest configuration needed to reproduce a verified setup. Document each file's purpose and destination. Exclude shell history, tokens, credentials, machine-local paths, and other private data.
-
-## Verification
-
-- [ ] Confirm the installed tools and versions.
-- [ ] Complete the roadmap phases in dependency order.
-- [ ] Document the Fish, Fisher, and Tide setup in dependency order.
-- [ ] Test each configuration before committing it.
 
 ## Troubleshooting
 
