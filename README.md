@@ -16,16 +16,6 @@
 
 ---
 
-## System
-
-| Component | Details |
-| :-- | :-- |
-| **OS** | Kubuntu 26.04 LTS |
-| **Desktop** | KDE Plasma 6 |
-| **Session** | Wayland |
-| **Device** | MSI Thin 15 B12UCX |
-| **CPU** | Intel Core i5-12450H |
-| **GPU** | NVIDIA GeForce RTX 2050 |
 
 ## Applications
 
@@ -36,7 +26,6 @@
 | **Editor** | Neovim |
 | **Multiplexer** | tmux |
 | **Git tools** | Git · LazyGit |
-| **Containers** | Docker |
 
 ---
 
@@ -82,6 +71,7 @@ k.dotfile/
 - [Configuration guide](docs/configuration-guide.md)
 - [Troubleshooting guide](docs/troubleshooting.md)
 - [Terminal and shell roadmap](docs/roadmap.md)
+- [System documentation](system/README.md)
 
 ---
 
