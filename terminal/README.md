@@ -28,7 +28,3 @@ Tool status and the implementation plan are tracked in the [terminal and shell r
 | eza | Modern `ls` replacement | [eza](https://github.com/eza-community/eza) |
 | ghq | Remote repository organizer | [ghq](https://github.com/x-motemen/ghq) |
 | fzf.fish | Fuzzy finder integration for Fish | [fzf.fish](https://github.com/PatrickF1/fzf.fish) |
-
-#
-
-
