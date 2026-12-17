@@ -29,14 +29,6 @@ Tool status and the implementation plan are tracked in the [terminal and shell r
 | ghq | Remote repository organizer | [ghq](https://github.com/x-motemen/ghq) |
 | fzf.fish | Fuzzy finder integration for Fish | [fzf.fish](https://github.com/PatrickF1/fzf.fish) |
 
-## Installation
+#
 
-Installed versions, package sources, and dependencies require verification. Follow the [implementation order](../docs/roadmap.md#implementation-order) in the roadmap.
 
-## Configuration
-
-Add only the smallest configuration needed to reproduce a verified setup. Document each file's purpose and destination. Exclude shell history, tokens, credentials, machine-local paths, and other private data.
-
-## Troubleshooting
-
-Record confirmed problems and tested solutions alongside the relevant terminal notes.
