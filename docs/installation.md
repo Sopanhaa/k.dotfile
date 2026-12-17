@@ -9,8 +9,6 @@ This guide will document how to reproduce the target Kubuntu environment.
 ## Prerequisites
 
 - Back up personal data before installation or restoration.
-- Verify the [system information](../system/system-info.md) and [hardware baseline](../system/hardware.md).
-- Complete the [software inventory](../system/installed-packages.md).
 - Use official installation media and documentation for the target release.
 
 ## Installation

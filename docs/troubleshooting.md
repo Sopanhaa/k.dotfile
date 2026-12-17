@@ -39,4 +39,4 @@ Copy this template when documenting a verified issue:
 
 ## References
 
-Use the official documentation links in the relevant [system](../system/README.md), [KDE](../kde/README.md), [terminal](../terminal/README.md), [development](../development/README.md), or [hardware](../hardware/README.md) guide.
+Use the official documentation links in the relevant [KDE](../kde/README.md), [terminal](../terminal/README.md), [development](../development/README.md), or [hardware](../hardware/README.md) guide.

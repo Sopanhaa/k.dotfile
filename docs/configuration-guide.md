@@ -12,7 +12,6 @@ This guide defines how configuration files and customization notes will be added
 | Terminal applications | `terminal/` |
 | Git and Docker | `development/` |
 | Hardware-specific settings | `hardware/` |
-| System records | `system/` |
 
 ## Configuration workflow
 

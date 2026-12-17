@@ -27,8 +27,6 @@
 | **CPU** | Intel Core i5-12450H |
 | **GPU** | NVIDIA GeForce RTX 2050 |
 
-Full hardware details: [system/hardware.md](system/hardware.md)
-
 ## Applications
 
 | Category | Application |
@@ -64,7 +62,6 @@ Add screenshots to assets/screenshots/, then uncomment and adjust the paths:
 
 ```text
 k.dotfile/
-├── system/        # OS info, hardware baseline, and package records
 ├── kde/           # Plasma, display, and Wayland notes
 ├── terminal/      # Ghostty, Fish, Tide, tmux, Neovim, LazyGit configs
 ├── development/   # Git and Docker configuration
@@ -85,7 +82,6 @@ k.dotfile/
 - [Configuration guide](docs/configuration-guide.md)
 - [Troubleshooting guide](docs/troubleshooting.md)
 - [Terminal and shell roadmap](docs/roadmap.md)
-- [System documentation](system/README.md)
 
 ---
 

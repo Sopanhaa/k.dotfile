@@ -2,7 +2,7 @@
 
 ## Overview
 
-This directory organizes hardware-specific documentation and future configuration for the target laptop. The supplied specifications are recorded in the [hardware baseline](../system/hardware.md).
+This directory organizes hardware-specific documentation and future configuration for the target laptop.
 
 No hardware settings have been applied or included.
 
