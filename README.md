@@ -69,7 +69,7 @@ k.dotfile/
 ├── terminal/      # Ghostty, Fish, Tide, tmux, Neovim, LazyGit configs
 ├── development/   # Git and Docker configuration
 ├── hardware/      # NVIDIA, graphics, audio, and power management
-├── docs/          # Installation, configuration, and troubleshooting guides
+├── docs/          # Installation, configuration, troubleshooting, and roadmap
 ├── scripts/       # Maintenance script notes
 ├── assets/        # Screenshots and diagrams
 ├── README.md
@@ -84,6 +84,7 @@ k.dotfile/
 - [Installation guide](docs/installation.md)
 - [Configuration guide](docs/configuration-guide.md)
 - [Troubleshooting guide](docs/troubleshooting.md)
+- [Terminal and shell roadmap](docs/roadmap.md)
 - [System documentation](system/README.md)
 
 ---

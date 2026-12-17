@@ -11,8 +11,12 @@ This file is an inventory template, not a verified installation manifest. No pac
 | Terminal | Ghostty, Fish, tmux, Neovim, LazyGit | Requires verification |
 | Fish ecosystem | Fisher, Tide | Requires verification |
 | Development | Git, Docker | Requires verification |
+| Fonts | BlexMono Nerd Font | Planned |
+| Fish plugins | z for Fish, fzf.fish | Planned |
+| Utilities | eza, ghq | Planned |
+| Workspace | herdr | Optional — under evaluation |
 
-Package names, versions, sources, and installation states remain undocumented.
+Package names, versions, sources, and installation states remain undocumented. Planned and optional tools are not installed; see the [terminal and shell roadmap](../docs/roadmap.md) for the implementation order.
 
 ## Installation
 
