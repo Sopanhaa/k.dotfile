@@ -28,23 +28,6 @@
 | Neovim | Text editor | [Neovim](https://neovim.io/doc/) |
 | LazyGit | Git terminal interface | [LazyGit](https://github.com/jesseduffield/lazygit) |
 
-## Preview
-
-<p align="center"><i>Screenshots coming soon.</i></p>
-
-<!--
-Add screenshots to assets/screenshots/, then uncomment and adjust the paths:
-
-<p align="center">
-  <img src="assets/screenshots/desktop.png" alt="Desktop" width="48%">
-  <img src="assets/screenshots/terminal.png" alt="Terminal" width="48%">
-</p>
-<p align="center">
-  <img src="assets/screenshots/desktop-full.png" alt="Full desktop" width="90%">
-</p>
--->
-
----
 
 ## Repository Structure
 
