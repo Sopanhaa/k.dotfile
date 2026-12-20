@@ -12,18 +12,10 @@ No hardware settings have been applied or included.
 | --- | --- |
 | `nvidia/` | Verified NVIDIA driver and GPU configuration notes |
 | `graphics/` | Graphics stack and display behavior |
-| `audio/` | Detected audio devices and configuration |
-| `power-management/` | Verified power, suspend, and battery settings |
 
 ## Installation and configuration
 
 Do not add driver, kernel, firmware, or boot changes without first confirming the hardware and consulting official documentation. Future changes must include verification and rollback notes.
-
-## Verification
-
-- [ ] Confirm the hardware baseline.
-- [ ] Record driver and firmware details only after inspecting the target system.
-- [ ] Test graphics, audio, and power behavior before documenting them as working.
 
 ## Troubleshooting
 
