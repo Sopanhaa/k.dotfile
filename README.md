@@ -11,24 +11,24 @@
 
 ## Terminal Setup
 
-- [Ghostty](https://ghostty.org/docs) — Terminal emulator
-- [tmux](https://github.com/tmux/tmux/wiki) — Terminal multiplexer
-- [Neovim](https://neovim.io/doc/) — Text editor
-- [LazyGit](https://github.com/jesseduffield/lazygit) — Git terminal interface
+- [Ghostty](https://ghostty.org/docs) - Terminal emulator
+- [tmux](https://github.com/tmux/tmux/wiki) - Terminal multiplexer
+- [Neovim](https://neovim.io/doc/) - Text editor
+- [LazyGit](https://github.com/jesseduffield/lazygit) - Git terminal interface
 
 ## Fonts
 
-- [BlexMono Nerd Font](https://www.nerdfonts.com/) — Terminal and prompt font with icons (planned)
+- [BlexMono Nerd Font](https://www.nerdfonts.com/) - Terminal and prompt font with icons (planned)
 
 ## Shell Setup (Kubuntu / Linux)
 
-- [Fish](https://fishshell.com/docs/current/) — Interactive shell
-- [Fisher](https://github.com/jorgebucaran/fisher) — Fish plugin manager
-- [Tide](https://github.com/IlanCosman/tide) — Fish prompt
-- [z for Fish](https://github.com/jethrokuan/z) — Directory jumping (planned)
-- [eza](https://github.com/eza-community/eza) — Modern `ls` replacement (planned)
-- [ghq](https://github.com/x-motemen/ghq) — Remote repository organizer (planned)
-- [fzf.fish](https://github.com/PatrickF1/fzf.fish) — Fuzzy finder integration for Fish (planned)
+- [Fish](https://fishshell.com/docs/current/) - Interactive shell
+- [Fisher](https://github.com/jorgebucaran/fisher) - Fish plugin manager
+- [Tide](https://github.com/IlanCosman/tide) - Fish prompt
+- [z for Fish](https://github.com/jethrokuan/z) - Directory jumping (planned)
+- [eza](https://github.com/eza-community/eza) - Modern `ls` replacement (planned)
+- [ghq](https://github.com/x-motemen/ghq) - Remote repository organizer (planned)
+- [fzf.fish](https://github.com/PatrickF1/fzf.fish) - Fuzzy finder integration for Fish (planned)
 
 See [terminal/README.md](terminal/README.md) for requirements, setup steps, and usage notes, and [docs/roadmap.md](docs/roadmap.md) for installation order and verification status.
 
@@ -75,12 +75,12 @@ See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](har
 
 ## Documentation
 
-- [Terminal](terminal/README.md) — Tool requirements, setup steps, and usage notes
-- [Development](development/README.md) — Git and Docker setup
-- [Hardware](hardware/README.md) — MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
-- [NVIDIA Setup](hardware/nvidia/README.md) — `setup-nvidia.sh` usage, safety checks, and rollback
-- [Scripts](scripts/README.md) — Maintenance script guidelines
-- [Terminal and shell roadmap](docs/roadmap.md) — Implementation order and verification checklist
+- [Terminal](terminal/README.md) - Tool requirements, setup steps, and usage notes
+- [Development](development/README.md) - Git and Docker setup
+- [Hardware](hardware/README.md) - MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
+- [NVIDIA Setup](hardware/nvidia/README.md) - `setup-nvidia.sh` usage, safety checks, and rollback
+- [Scripts](scripts/README.md) - Maintenance script guidelines
+- [Terminal and shell roadmap](docs/roadmap.md) - Implementation order and verification checklist
 
 ---
 
