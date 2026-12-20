@@ -1,7 +1,7 @@
 <h1 align="center">k.dotfile</h1>
 
 <p align="center">
-  <i>My personal dotfiles and documentation for a Kubuntu + KDE Plasma 6 (Wayland) desktop.</i>
+  <i>My personal dotfiles and documentation</i>
 </p>
 
 <p align="center">
