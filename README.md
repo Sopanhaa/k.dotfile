@@ -62,6 +62,36 @@ k.dotfile/
 
 ---
 
+## Quick Setup
+
+### NVIDIA Driver & PRIME
+
+Use the included read-only check first, then apply changes with confirmation prompts:
+
+```bash
+cd hardware/nvidia
+chmod +x setup-nvidia.sh
+./setup-nvidia.sh --check
+```
+
+Install Ubuntu's recommended driver or switch PRIME to On-Demand:
+
+```bash
+sudo ./setup-nvidia.sh --install-driver
+sudo ./setup-nvidia.sh --prime on-demand
+sudo reboot
+```
+
+Generate a diagnostic report:
+
+```bash
+./setup-nvidia.sh --report
+```
+
+See [hardware/nvidia/README.md](hardware/nvidia/README.md) for safety checks, options, and rollback instructions.
+
+---
+
 ## Documentation
 
 - [Hardware](hardware/README.md) — MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
