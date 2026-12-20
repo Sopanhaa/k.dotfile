@@ -16,7 +16,6 @@
 
 ---
 
-
 ## Applications
 
 | Tool | Purpose | Official documentation |
@@ -51,13 +50,11 @@ Add screenshots to assets/screenshots/, then uncomment and adjust the paths:
 
 ```text
 k.dotfile/
-├── kde/           
-├── terminal/      # Ghostty, Fish, Tide, tmux, Neovim, LazyGit configs
-├── development/
-├── hardware/      # NVIDIA, graphics, audio, and power management
-├── docs/         
+├── terminal/      # Ghostty, Fish, Fisher, Tide, tmux, and LazyGit configs
+├── development/   # Git and Docker documentation and configs
+├── hardware/      # NVIDIA setup script, reports, and graphics docs
+├── docs/          # Roadmaps and planning notes
 ├── scripts/       # Maintenance script notes
-├── assets/        # Screenshots and diagrams
 ├── README.md
 ├── LICENSE
 └── .gitignore
@@ -67,6 +64,11 @@ k.dotfile/
 
 ## Documentation
 
+- [Hardware](hardware/README.md) — MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
+- [NVIDIA Setup](hardware/nvidia/README.md) — `setup-nvidia.sh` usage, safety checks, and rollback
+- [Terminal](terminal/README.md) — Shell and terminal setup
+- [Development](development/README.md) — Git and Docker setup
+- [Scripts](scripts/README.md) — Maintenance script notes
 - [Terminal and shell roadmap](docs/roadmap.md)
 
 ---
