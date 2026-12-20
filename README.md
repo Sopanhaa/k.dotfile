@@ -4,7 +4,7 @@
   <i>My personal dotfiles and documentation</i>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://kubuntu.org"><img src="https://img.shields.io/badge/Kubuntu_26.04_LTS-0079C1?style=flat-square&logo=kubuntu&logoColor=white" alt="Kubuntu 26.04 LTS"></a>
   <a href="https://kde.org/plasma-desktop/"><img src="https://img.shields.io/badge/KDE_Plasma_6-1D99F3?style=flat-square&logo=kdeplasma&logoColor=white" alt="KDE Plasma 6"></a>
   <a href="https://wayland.freedesktop.org"><img src="https://img.shields.io/badge/Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=black" alt="Wayland"></a>
@@ -12,7 +12,15 @@
   <a href="https://fishshell.com"><img src="https://img.shields.io/badge/Fish-34C534?style=flat-square&logo=fishshell&logoColor=white" alt="Fish"></a>
   <a href="https://neovim.io"><img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License"></a>
-</p>
+</p> -->
+
+[![Distro](https://img.shields.io/badge/OS-Kubuntu_26.04-blue.svg)](https://kubuntu.org/)
+[![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-1D99F3.svg)](https://kde.org/plasma-desktop/)
+[![Editor](https://img.shields.io/badge/Editor-VS_Code-blue.svg)](https://code.visualstudio.com/)
+[![Shell](https://img.shields.io/badge/Shell-Fish-orange.svg)](https://fishshell.com/)
+[![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
+[![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-lightgrey.svg)](https://www.nerdfonts.com/)
+[![GPU](https://img.shields.io/badge/GPU-NVIDIA_RTX_2050-green.svg)](https://www.nvidia.com/)
 
 ---
 
