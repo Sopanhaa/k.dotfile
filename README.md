@@ -45,16 +45,40 @@ k.dotfile/
 
 ---
 
-## Quick Setup
-
 ### NVIDIA Driver & PRIME
+
+**1. Check available NVIDIA drivers**
 
 ```bash
 ubuntu-drivers devices
+```
+
+**2. Install the recommended driver**
+
+```bash
 sudo ubuntu-drivers install
+```
+
+**3. Configure NVIDIA PRIME (On-Demand)**
+
+```bash
 sudo prime-select on-demand
+```
+
+**4. Reboot the system**
+
+```bash
 sudo reboot
 ```
+
+**5. Verify NVIDIA configuration**
+
+```bash
+nvidia-smi
+prime-select query
+```
+
+**Note:** If the NVIDIA driver is already installed and working, skip the installation step.
 
 See [hardware/README.md](hardware/README.md) for details.
 
