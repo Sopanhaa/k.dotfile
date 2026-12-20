@@ -9,8 +9,6 @@
 [![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
 [![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-lightgrey.svg)](https://www.nerdfonts.com/)
 
-```
-
 ## Terminal Setup
 
 - [Ghostty](https://ghostty.org/docs) — Terminal emulator
