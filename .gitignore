@@ -9,6 +9,13 @@
 *.log
 logs/
 
+# NVIDIA setup output (keep only directory placeholders)
+!hardware/nvidia/logs/
+hardware/nvidia/logs/*
+hardware/nvidia/reports/*
+!hardware/nvidia/logs/.gitkeep
+!hardware/nvidia/reports/.gitkeep
+
 # Backup and conflict files
 *.bak
 *.backup
