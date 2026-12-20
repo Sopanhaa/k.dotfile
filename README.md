@@ -1,5 +1,3 @@
-<h1 align="center">k.dotfile</h1>
-
 <div align="center">
 
 # k.dotfile
