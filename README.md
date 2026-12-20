@@ -29,7 +29,7 @@
 | LazyGit | Git terminal interface | [LazyGit](https://github.com/jesseduffield/lazygit) |
 
 
-## Repository Structure
+<!-- ## Repository Structure
 
 ```text
 k.dotfile/
@@ -41,7 +41,7 @@ k.dotfile/
 ├── README.md
 ├── LICENSE
 └── .gitignore
-```
+``` -->
 
 ---
 
