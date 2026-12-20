@@ -1,17 +1,19 @@
 <h1 align="center">k.dotfile</h1>
 
-<p align="center">
-  <i>My personal dotfiles and documentation</i>
-</p>
+<div align="center">
 
-[![Distro](https://img.shields.io/badge/OS-Kubuntu_26.04-blue.svg)](https://kubuntu.org/)
-[![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-1D99F3.svg)](https://kde.org/plasma-desktop/)
+# k.dotfile
+
+*My personal dotfiles and documentation*
+
+[![OS](https://img.shields.io/badge/OS-Kubuntu_26.04-blue.svg)](https://kubuntu.org/)
+[![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-1D99F3.svg)](https://kde.org/)
 [![Editor](https://img.shields.io/badge/Editor-VS_Code-blue.svg)](https://code.visualstudio.com/)
 [![Shell](https://img.shields.io/badge/Shell-Fish-orange.svg)](https://fishshell.com/)
 [![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
 [![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-lightgrey.svg)](https://www.nerdfonts.com/)
 
----
+</div>
 
 ## Applications
 
