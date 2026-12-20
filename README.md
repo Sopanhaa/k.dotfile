@@ -9,18 +9,6 @@
 [![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
 [![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-lightgrey.svg)](https://www.nerdfonts.com/)
 
-## Repository Structure
-
-```text
-k.dotfile/
-├── terminal/      # Terminal, shell, font, and CLI tool notes & future configs
-├── development/   # Git and Docker documentation and future configs
-├── hardware/      # NVIDIA setup script, reports, and graphics docs
-├── docs/          # Roadmaps and planning notes
-├── scripts/       # Maintenance script guidelines and future scripts
-├── README.md
-├── LICENSE
-└── .gitignore
 ```
 
 ## Terminal Setup
