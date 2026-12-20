@@ -104,13 +104,6 @@ Findings from official sources ([herdr.dev](https://herdr.dev/), [herdrdev/herdr
 - It **overlaps with tmux** (persistent sessions, workspace management). Decide which tool owns session management to avoid duplicate tooling.
 - The installer is a `curl | sh` script. Review it before execution and record the installed version.
 
-Decision checklist:
-
-- [ ] Confirm the use case (managing AI coding agent terminals) is not already covered by tmux.
-- [ ] Test the herdr TUI on Kubuntu 26.04 under Wayland inside Ghostty.
-- [ ] If adopting the desktop app, verify Vulkan support with the NVIDIA driver.
-- [ ] Record the decision here and update the tool status above.
-
 ## References
 
 - [Ghostty installation](https://ghostty.org/docs/install/binary)

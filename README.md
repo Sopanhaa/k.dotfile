@@ -19,15 +19,15 @@
 
 ## Applications
 
-| Category | Application |
-| :-- | :-- |
-| **Terminal** | Ghostty |
-| **Shell** | Fish · Tide · Fisher |
-| **Editor** | Neovim |
-| **Multiplexer** | tmux |
-| **Git tools** | Git · LazyGit |
-
----
+| Tool | Purpose | Official documentation |
+| --- | --- | --- |
+| Ghostty | Terminal emulator | [Ghostty](https://ghostty.org/docs) |
+| Fish | Interactive shell | [Fish](https://fishshell.com/docs/current/) |
+| Fisher | Fish plugin manager | [Fisher](https://github.com/jorgebucaran/fisher) |
+| Tide | Fish prompt | [Tide](https://github.com/IlanCosman/tide) |
+| tmux | Terminal multiplexer | [tmux](https://github.com/tmux/tmux/wiki) |
+| Neovim | Text editor | [Neovim](https://neovim.io/doc/) |
+| LazyGit | Git terminal interface | [LazyGit](https://github.com/jesseduffield/lazygit) |
 
 ## Preview
 
@@ -51,11 +51,11 @@ Add screenshots to assets/screenshots/, then uncomment and adjust the paths:
 
 ```text
 k.dotfile/
-├── kde/           # Plasma, display, and Wayland notes
+├── kde/           
 ├── terminal/      # Ghostty, Fish, Tide, tmux, Neovim, LazyGit configs
-├── development/   # Git and Docker configuration
+├── development/
 ├── hardware/      # NVIDIA, graphics, audio, and power management
-├── docs/          # Terminal and shell roadmap
+├── docs/         
 ├── scripts/       # Maintenance script notes
 ├── assets/        # Screenshots and diagrams
 ├── README.md
@@ -68,7 +68,6 @@ k.dotfile/
 ## Documentation
 
 - [Terminal and shell roadmap](docs/roadmap.md)
-- [System documentation](system/README.md)
 
 ---
 
