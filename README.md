@@ -1,4 +1,4 @@
-# k.dotfile
+# **k.dotfile**
 
 *My personal dotfiles and documentation for Kubuntu 26.04 LTS*
 
