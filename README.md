@@ -1,6 +1,6 @@
 # **k.dotfile**
 
-*My personal dotfiles and documentation for Kubuntu 26.04 LTS*
+My dotfiles and documentation 
 
 [![OS](https://img.shields.io/badge/OS-Kubuntu_26.04-blue.svg)](https://kubuntu.org/)
 [![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-27AE9A.svg)](https://kde.org/)
