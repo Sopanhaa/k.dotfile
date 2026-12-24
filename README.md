@@ -7,7 +7,7 @@
 [![Editor](https://img.shields.io/badge/Editor-Neovim%20%2F%20VS_Code-green.svg)](https://neovim.io/)
 [![Shell](https://img.shields.io/badge/Shell-Fish-orange.svg)](https://fishshell.com/)
 [![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
-[![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-lightgrey.svg)](https://www.nerdfonts.com/)
+[![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-FCA64F.svg)](https://www.nerdfonts.com/)
 
 ## Terminal Setup
 
