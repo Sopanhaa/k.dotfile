@@ -48,7 +48,7 @@ Generate a diagnostic report:
 
 ## Files
 
-- [`nvidia/`](nvidia/) — Verified NVIDIA setup scripts and documentation
+- [`nvidia/`](nvidia/) - Verified NVIDIA setup scripts and documentation
 
 ## References
 
