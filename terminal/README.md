@@ -1,7 +1,6 @@
-# Terminal
+# Terminal Setup
 
-Step-by-step setup for **Kubuntu 26.04 LTS**.
-No application configuration files have been imported yet.
+Terminal setup for **Kubuntu 26.04 LTS**.
 
 ## 1. Update the System
 
@@ -10,9 +9,9 @@ sudo apt update
 sudo apt upgrade -y
 ```
 
-## 2. Install the Font
+## 2. Install BlexMono Nerd Font
 
-Download `BlexMono.zip` from [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases), extract it to `~/.local/share/fonts`, then refresh the font cache:
+Download `BlexMono.zip` from [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases), extract it to `~/.local/share/fonts`, and refresh the font cache:
 
 ```bash
 mkdir -p ~/.local/share/fonts
@@ -24,33 +23,25 @@ fc-list | grep -i blex
 
 ```bash
 sudo apt install -y ghostty
-```
-```bash 
 ghostty --version
 ```
+
 Configuration: `~/.config/ghostty/config`
 
 ## 4. Install Fish
 
 ```bash
 sudo apt install -y fish
-```
-
-Create the config and start Fish:
-
-```bash
 mkdir -p ~/.config/fish
 touch ~/.config/fish/config.fish
 fish
 ```
 
-Verify Fish:
+Verify and set Fish as the default shell:
 
 ```fish
 fish --version
 ```
-
-Set Fish as the default shell:
 
 ```bash
 chsh -s "$(which fish)"
@@ -64,11 +55,10 @@ Run inside Fish:
 
 ```fish
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source
-```
-```fish
 fisher install jorgebucaran/fisher
 fisher list
 ```
+
 ## 6. Install Tide
 
 Run inside Fish:
@@ -78,32 +68,29 @@ fisher install IlanCosman/tide@v6
 tide configure
 ```
 
-Choose the BlexMono Nerd Font when Tide asks for a prompt font.
+Choose BlexMono Nerd Font when configuring the prompt.
 
 ## 7. Install tmux
 
 ```bash
 sudo apt install -y tmux
-```
-```bash
 tmux -V
 ```
+
 Configuration: `~/.config/tmux/tmux.conf`
 
 ## 8. Optional Tools
 
-Install only after the core setup is verified:
+| Tool | Purpose |
+| --- | --- |
+| [z for Fish](https://github.com/jethrokuan/z) | Directory jumping |
+| [eza](https://github.com/eza-community/eza) | Modern `ls` |
+| [fzf.fish](https://github.com/PatrickF1/fzf.fish) | Fuzzy finder |
+| [ghq](https://github.com/x-motemen/ghq) | Repository organizer |
+| [Neovim](https://neovim.io/doc/) | Text editor |
+| [LazyGit](https://github.com/jesseduffield/lazygit) | Git terminal interface |
 
-| Tool | Purpose | Install |
-| --- | --- | --- |
-| [z for Fish](https://github.com/jethrokuan/z) | Directory jumping | `fisher install jethrokuan/z` |
-| [eza](https://github.com/eza-community/eza) | Modern `ls` | `sudo apt install eza` |
-| [fzf.fish](https://github.com/PatrickF1/fzf.fish) | Fuzzy finder | Install `fzf fd-find bat`, then `fisher install PatrickF1/fzf.fish` |
-| [ghq](https://github.com/x-motemen/ghq) | Repository organizer | Install Go, then `go install github.com/x-motemen/ghq@latest` |
-| [Neovim](https://neovim.io/doc/) | Text editor | Follow the official installation guide |
-| [LazyGit](https://github.com/jesseduffield/lazygit) | Git terminal interface | Follow the official installation guide |
-
-## 9. Verify the Setup
+## 9. Verify
 
 ```bash
 fish --version
@@ -119,8 +106,4 @@ fisher list
 type tide
 ```
 
-## Notes
-
-- Keep tokens, local paths, and machine-specific values out of Git.
-- Do not continue to the next step if the current tool fails verification.
-- See the [terminal and shell roadmap](../docs/roadmap.md) for the full planned tool list.
+Keep tokens, local paths, and machine-specific values out of Git.
