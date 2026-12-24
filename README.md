@@ -75,6 +75,7 @@ See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](har
 
 ## Documentation
 
+- [Post-Installation Setup](docs/post-installation.md) - Minimal after-installation checklist for Ubuntu and Kubuntu
 - [Terminal](terminal/README.md) - Tool requirements, setup steps, and usage notes
 - [Development](development/README.md) - Git and Docker setup
 - [Hardware](hardware/README.md) - MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
