@@ -18,10 +18,30 @@ No application configuration files have been imported yet.
 
 ## Basic Setup
 
-Install the core tools:
+Install Fish first:
 
 ```bash
-sudo apt install -y fish tmux
+sudo apt install -y fish
+```
+
+Create the Fish config and start Fish:
+
+```bash
+mkdir -p ~/.config/fish
+touch ~/.config/fish/config.fish
+fish
+```
+
+Set Fish as the default shell:
+
+```bash
+chsh -s "$(which fish)"
+```
+
+Install tmux:
+
+```bash
+sudo apt install -y tmux
 ```
 
 Install Fisher:
