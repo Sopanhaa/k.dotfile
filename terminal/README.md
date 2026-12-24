@@ -1,7 +1,6 @@
-# Terminal Setup Plan
+# Terminal
 
 Step-by-step setup for **Kubuntu 26.04 LTS**.
-
 No application configuration files have been imported yet.
 
 ## 1. Update the System
@@ -25,9 +24,10 @@ fc-list | grep -i blex
 
 ```bash
 sudo apt install -y ghostty
+```
+```bash 
 ghostty --version
 ```
-
 Configuration: `~/.config/ghostty/config`
 
 ## 4. Install Fish
@@ -64,10 +64,11 @@ Run inside Fish:
 
 ```fish
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source
+```
+```fish
 fisher install jorgebucaran/fisher
 fisher list
 ```
-
 ## 6. Install Tide
 
 Run inside Fish:
@@ -83,9 +84,10 @@ Choose the BlexMono Nerd Font when Tide asks for a prompt font.
 
 ```bash
 sudo apt install -y tmux
+```
+```bash
 tmux -V
 ```
-
 Configuration: `~/.config/tmux/tmux.conf`
 
 ## 8. Optional Tools
