@@ -33,8 +33,11 @@
 See [terminal/README.md](terminal/README.md) for requirements, setup steps, and usage notes, and [docs/roadmap.md](docs/roadmap.md) for installation order and verification status.
 
 ---
+## After installation 
 
-- [After-installation](docs/after-installation.md) - after installation for ubuntu && kubuntu
+- [After installation](docs/after-installation.md) - after installation for ubuntu && kubuntu
+
+---
 
 ## Hardware Setup (NVIDIA Driver & PRIME)
 
