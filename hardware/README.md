@@ -49,7 +49,6 @@ Generate a diagnostic report:
 ## Files
 
 - [`nvidia/`](nvidia/) — Verified NVIDIA setup scripts and documentation
-- [`graphics/`](graphics/) — Planned graphics configuration
 
 ## References
 
