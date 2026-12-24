@@ -1,4 +1,4 @@
-# NVIDIA Setup for Kubuntu
+# NVIDIA Kubuntu Script
 
 Safety-first tools for inspecting NVIDIA hybrid graphics, installing Ubuntu's recommended driver, configuring PRIME, and creating reports.
 
