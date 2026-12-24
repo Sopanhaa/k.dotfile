@@ -1,8 +1,4 @@
-# Post-Installation Setup
-
-## Overview
-
-after-installation checklist for Ubuntu Desktop and Kubuntu.
+# After Installation Setup
 
 - Applies to: Ubuntu Desktop and Kubuntu
 - Package manager: APT
@@ -28,18 +24,18 @@ sudo apt install -y \
 
 | Package | Why install it? |
 | --- | --- |
-| `git` | Manage source code and work with GitHub/GitLab |
-| `curl` | Test APIs and make HTTP requests |
-| `wget` | Download files from URLs |
-| `unzip` | Extract ZIP files |
-| `fastfetch` | View basic system information |
-| `btop` | Monitor CPU, memory, disks, network, and processes |
+| [`git`](https://git-scm.com/) | Manage source code and work with GitHub/GitLab |
+| [`curl`](https://curl.se/) | Test APIs and make HTTP requests |
+| [`wget`](https://www.gnu.org/software/wget/) | Download files from URLs |
+| [`unzip`](https://infozip.sourceforge.net/) | Extract ZIP files |
+| [`fastfetch`](https://github.com/fastfetch-cli/fastfetch) | View basic system information |
+| [`btop`](https://github.com/aristocratos/btop) | Monitor CPU, memory, disks, network, and processes |
 
 > **Note:** `fastfetch` is available in the official repositories on Ubuntu 24.10 and later. On Ubuntu 24.04 LTS, install it from the [upstream releases](https://github.com/fastfetch-cli/fastfetch/releases) or use `neofetch` instead.
 
 ## 3. Optional: Install Flatpak
 
-Install Flatpak only if you plan to use Flatpak applications:
+Install Flatpak if you to use Flatpak applications:
 
 ```bash
 sudo apt install -y flatpak
