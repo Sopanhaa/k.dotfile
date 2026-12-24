@@ -22,73 +22,17 @@
 
 ## Shell Setup (Kubuntu / Linux)
 
-- [Fish](https://fishshell.com/docs/current/) - Interactive shell
-- [Fisher](https://github.com/jorgebucaran/fisher) - Fish plugin manager
-- [Tide](https://github.com/IlanCosman/tide) - Fish prompt
-- [z for Fish](https://github.com/jethrokuan/z) - Directory jumping (planned)
-- [eza](https://github.com/eza-community/eza) - Modern `ls` replacement (planned)
-- [ghq](https://github.com/x-motemen/ghq) - Remote repository organizer (planned)
-- [fzf.fish](https://github.com/PatrickF1/fzf.fish) - Fuzzy finder integration for Fish (planned)
+- [Fish](https://fishshell.com/) — Interactive shell
+- [Ghostty](https://ghostty.org/) — Terminal emulator
+- [tmux](https://github.com/tmux/tmux) — Terminal multiplexer
+- [Neovim](https://neovim.io/) — Text editor
+- [LazyGit](https://github.com/jesseduffield/lazygit) — Git terminal interface
+- [Tide](https://github.com/IlanCosman/tide) — Fish prompt
 
-See [terminal/README.md](terminal/README.md) for requirements, setup steps, and usage notes, and [docs/roadmap.md](docs/roadmap.md) for installation order and verification status.
+## Roadmap
 
----
-## After installation 
+- [Terminal and shell roadmap](docs/roadmap.md) — Planned tools and verification status
 
-- [After installation](docs/after-installation.md) - after installation for ubuntu && kubuntu
+## License
 
----
-
-## Hardware Setup (NVIDIA Driver & PRIME)
-
-**1. Check available NVIDIA drivers**
-
-```bash
-ubuntu-drivers devices
-```
-
-**2. Install the recommended driver**
-
-```bash
-sudo ubuntu-drivers install
-```
-
-**3. Configure NVIDIA PRIME (On-Demand)**
-
-```bash
-sudo prime-select on-demand
-```
-
-**4. Reboot the system**
-
-```bash
-sudo reboot
-```
-
-**5. Verify NVIDIA configuration**
-
-```bash
-nvidia-smi
-prime-select query
-```
-
-> **Note:** If the NVIDIA driver is already installed and working, skip the installation step.
-
-See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](hardware/nvidia/README.md) for details, safety checks, and rollback steps.
-
----
-
-## Documentation
-- [Terminal](terminal/README.md) - Tool requirements, setup steps, and usage notes
-- [Development](development/README.md) - Git and Docker setup
-- [Hardware](hardware/README.md) - MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
-- [NVIDIA Setup](hardware/nvidia/README.md) - `setup-nvidia.sh` usage, safety checks, and rollback
-- [Scripts](scripts/README.md) - Maintenance script guidelines
-- [Terminal and shell roadmap](docs/roadmap.md) - Implementation order and verification checklist
-
----
-
-## References & License
-
-- Tooling and documentation structure inspired by [craftzdog/dotfiles](https://github.com/craftzdog/dotfiles)
-- Released under the [MIT License](LICENSE)
+Released under the [MIT License](LICENSE).
