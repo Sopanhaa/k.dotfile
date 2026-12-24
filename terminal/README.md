@@ -10,11 +10,13 @@ sudo apt update
 sudo apt upgrade -y
 ```
 
-## 2. Install Ghostty First
+## 2. Install Ghostty
 
 ```bash
 sudo apt install -y ghostty
 ```
+Verify Ghostty: 
+
 ```bash 
 ghostty --version
 ```
@@ -48,7 +50,7 @@ chsh -s "$(which fish)"
 
 Log out and back in to use Fish in new terminal sessions.
 
-## 4. Install the Font
+## 4. Install Font
 
 Download `BlexMono.zip` from [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases), extract it to `~/.local/share/fonts`, then refresh the font cache:
 
@@ -65,6 +67,8 @@ Run inside Fish:
 ```fish
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source
 ```
+Verify Fisher:
+
 ```fish
 fisher install jorgebucaran/fisher
 fisher list
@@ -85,6 +89,8 @@ Choose the BlexMono Nerd Font when Tide asks for a prompt font.
 ```bash
 sudo apt install -y tmux
 ```
+Verify tmux: 
+
 ```bash
 tmux -V
 ```
