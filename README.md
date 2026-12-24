@@ -34,6 +34,8 @@ See [terminal/README.md](terminal/README.md) for requirements, setup steps, and 
 
 ---
 
+- [After-installation](docs/after-installation.md) - after installation for ubuntu && kubuntu
+
 ## Hardware Setup (NVIDIA Driver & PRIME)
 
 **1. Check available NVIDIA drivers**
@@ -74,8 +76,6 @@ See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](har
 ---
 
 ## Documentation
-
-- [Post-Installation Setup](docs/post-installation.md) - Minimal after-installation checklist for Ubuntu and Kubuntu
 - [Terminal](terminal/README.md) - Tool requirements, setup steps, and usage notes
 - [Development](development/README.md) - Git and Docker setup
 - [Hardware](hardware/README.md) - MSI Thin 15 B12UCX specs, NVIDIA setup, and troubleshooting
@@ -88,5 +88,4 @@ See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](har
 ## References & License
 
 - Tooling and documentation structure inspired by [craftzdog/dotfiles](https://github.com/craftzdog/dotfiles)
-- README badge design inspired by [nmdra/Dotfiles](https://github.com/nmdra/Dotfiles)
 - Released under the [MIT License](LICENSE)
