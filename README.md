@@ -1,6 +1,6 @@
 # **k.dotfile**
 
-My dotfiles and documentation 
+My dotfiles and documentation. 
 
 [![OS](https://img.shields.io/badge/OS-Kubuntu_26.04-blue.svg)](https://kubuntu.org/)
 [![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-27AE9A.svg)](https://kde.org/)
@@ -37,6 +37,7 @@ See [terminal/README.md](terminal/README.md) for requirements, setup steps, and 
 
 - [After installation](docs/after-installation.md) 
 - [Config terminal](terminal/README.md) 
+
 ## Hardware Setup NVIDIA Driver & PRIME
 
 **Check available NVIDIA drivers**
