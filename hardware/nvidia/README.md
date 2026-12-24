@@ -110,10 +110,10 @@ For driver rollback, review the timestamped log and `/var/log/apt/history.log` b
 
 ## Files
 
-- `setup-nvidia.sh` — Main command
-- `modules/` — Detection and configuration modules
-- `logs/` — Action logs
-- `reports/` — Diagnostic reports
+- `setup-nvidia.sh` - Main command
+- `modules/` - Detection and configuration modules
+- `logs/` - Action logs
+- `reports/` - Diagnostic reports
 
 ## References
 
