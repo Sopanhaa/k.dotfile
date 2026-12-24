@@ -32,13 +32,19 @@ sudo apt install -y git curl wget unzip fastfetch btop
 
 > `fastfetch` is available in Ubuntu 24.10+. On Ubuntu 24.04 LTS, use [GitHub Releases](https://github.com/fastfetch-cli/fastfetch/releases?utm_source=chatgpt.com) or `neofetch`.
 
-## 3. Optional: Install Flatpak
+## 3. Optional Install Flatpak
+
+Installs Flatpak:
 
 ```bash
 sudo apt install -y flatpak
 sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
+Add Flathub Repository:
 
+```bash
+sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
 Official resources:
 
 - [Flatpak website](https://flatpak.org/)
