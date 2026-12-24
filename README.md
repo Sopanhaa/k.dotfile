@@ -3,7 +3,11 @@
 *My personal dotfiles and documentation for Kubuntu 26.04 LTS*
 
 [![OS](https://img.shields.io/badge/OS-Kubuntu_26.04-blue.svg)](https://kubuntu.org/)
+<<<<<<< HEAD
 [![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-1D99F3.svg)](https://kde.org/)
+=======
+[![Desktop](https://img.shields.io/badge/Desktop-KDE_Plasma-27AE9A.svg)](https://kde.org/)
+>>>>>>> 1ce2dfa (update color DE)
 [![Editor](https://img.shields.io/badge/Editor-Neovim%20%2F%20VS_Code-green.svg)](https://neovim.io/)
 [![Shell](https://img.shields.io/badge/Shell-Fish-orange.svg)](https://fishshell.com/)
 [![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
