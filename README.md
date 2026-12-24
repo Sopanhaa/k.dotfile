@@ -45,7 +45,7 @@ See [terminal/README.md](terminal/README.md) for requirements, setup steps, and 
 ubuntu-drivers devices
 ```
 
-**2. Install the recommended driver**
+**2. Install recommended driver**
 
 ```bash
 sudo ubuntu-drivers install
@@ -72,7 +72,7 @@ prime-select query
 
 > **Note:** If the NVIDIA driver is already installed and working, skip the installation step.
 
-See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](hardware/nvidia/README.md) for details, safety checks, and rollback steps.
+<!-- See [hardware/README.md](hardware/README.md) and [hardware/nvidia/README.md](hardware/nvidia/README.md) for details, safety checks, and rollback steps. -->
 
 ---
 
