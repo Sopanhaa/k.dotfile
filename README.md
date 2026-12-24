@@ -20,7 +20,7 @@ My dotfiles and documentation.
 
 - [BlexMono Nerd Font](https://www.nerdfonts.com/) - Terminal and prompt font icons
 
-## Shell Setup (Kubuntu / Linux)
+## Shell Setup Kubuntu / Linux
 
 - [Fish](https://fishshell.com/docs/current/) - Interactive shell
 - [Fisher](https://github.com/jorgebucaran/fisher) - Fish plugin manager
