@@ -31,7 +31,7 @@ sudo apt install -y \
 | [`fastfetch`](https://github.com/fastfetch-cli/fastfetch) | View basic system information |
 | [`btop`](https://github.com/aristocratos/btop) | Monitor CPU, memory, disks, network, and processes |
 
-> **Note:** `fastfetch` is available in the official repositories on Ubuntu 24.10 and later. On Ubuntu 24.04 LTS, install it from the [upstream releases](https://github.com/fastfetch-cli/fastfetch/releases) or use `neofetch` instead.
+> **Note:** `fastfetch` is available in Ubuntu 24.10+. For Ubuntu 24.04 LTS, install it from [GitHub Releases](https://github.com/fastfetch-cli/fastfetch/releases?utm_source=chatgpt.com) or use `neofetch`.
 
 ## 3. Optional: Install Flatpak
 
