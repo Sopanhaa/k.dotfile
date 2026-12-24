@@ -103,11 +103,11 @@ Install only after the core setup is verified:
 | Tool | Purpose | Install |
 | --- | --- | --- |
 | [z for Fish](https://github.com/jethrokuan/z) | Directory jumping | `fisher install jethrokuan/z` |
-| [eza](https://github.com/eza-community/eza) | Modern `ls` | `sudo apt install eza` |
-| [fzf.fish](https://github.com/PatrickF1/fzf.fish) | Fuzzy finder | Install `fzf fd-find bat`, then `fisher install PatrickF1/fzf.fish` |
-| [ghq](https://github.com/x-motemen/ghq) | Repository organizer | Install Go, then `go install github.com/x-motemen/ghq@latest` |
-| [Neovim](https://neovim.io/doc/) | Text editor | Follow the official installation guide |
-| [LazyGit](https://github.com/jesseduffield/lazygit) | Git terminal interface | Follow the official installation guide |
+| [eza](https://github.com/eza-community/eza) | Modern `ls` replacement | `sudo apt install -y eza` |
+| [fzf.fish](https://github.com/PatrickF1/fzf.fish) | Fuzzy finder for Fish | `sudo apt install -y fzf fd-find bat`<br>`fisher install PatrickF1/fzf.fish` |
+| [ghq](https://github.com/x-motemen/ghq) | Organize remote Git repositories | Install Go, then `go install github.com/x-motemen/ghq@latest` |
+| [Neovim](https://neovim.io/doc/) | Terminal text editor | Follow the [official installation guide](https://neovim.io/doc/user/) |
+| [LazyGit](https://github.com/jesseduffield/lazygit) | Terminal Git interface | Follow the [official installation guide](https://github.com/jesseduffield/lazygit#installation) |
 
 ## 9. Verify the Setup
 

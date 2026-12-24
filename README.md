@@ -35,8 +35,8 @@ See [terminal/README.md](terminal/README.md) for requirements, setup steps, and 
 ---
 ## Quick Start 
 
-- [After installation](docs/after-installation.md)  after installation for ubuntu && kubuntu
-
+- [After installation](docs/after-installation.md) 
+- [Config terminal](terminal/README.md) 
 ## Hardware Setup (NVIDIA Driver & PRIME)
 
 **1. Check available NVIDIA drivers**
