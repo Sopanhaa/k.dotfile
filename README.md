@@ -9,7 +9,7 @@
 [![Terminal](https://img.shields.io/badge/Terminal-Ghostty-black.svg)](https://ghostty.org/)
 [![Font](https://img.shields.io/badge/Font-BlexMono_Nerd_Font-FCA64F.svg)](https://www.nerdfonts.com/)
 
-## Terminal Setup
+## Terminal Setups
 
 - [Ghostty](https://ghostty.org/docs) - Terminal emulator
 - [tmux](https://github.com/tmux/tmux/wiki) - Terminal multiplexer
