@@ -18,7 +18,7 @@
 
 ## Fonts
 
-- [BlexMono Nerd Font](https://www.nerdfonts.com/) - Terminal and prompt font with icons (planned)
+- [BlexMono Nerd Font](https://www.nerdfonts.com/) - Terminal and prompt font icons
 
 ## Shell Setup (Kubuntu / Linux)
 
