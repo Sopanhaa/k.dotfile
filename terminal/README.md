@@ -1,35 +1,53 @@
-# Terminal
+# Terminal Setup Plan
 
-Terminal, shell, font, and CLI setup for **Kubuntu 26.04 LTS**.
+Step-by-step setup for **Kubuntu 26.04 LTS**.
 
 No application configuration files have been imported yet.
 
-## Tools
+## 1. Update the System
 
-| Tool | Purpose |
-| --- | --- |
-| [Ghostty](https://ghostty.org/docs) | Terminal emulator |
-| [tmux](https://github.com/tmux/tmux/wiki) | Terminal multiplexer |
-| [Neovim](https://neovim.io/doc/) | Text editor |
-| [LazyGit](https://github.com/jesseduffield/lazygit) | Git terminal interface |
-| [Fish](https://fishshell.com/docs/current/) | Interactive shell |
-| [Fisher](https://github.com/jorgebucaran/fisher) | Fish plugin manager |
-| [Tide](https://github.com/IlanCosman/tide) | Fish prompt |
+```bash
+sudo apt update
+sudo apt upgrade -y
+```
 
-## Basic Setup
+## 2. Install the Font
 
-Install Fish first:
+Download `BlexMono.zip` from [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases), extract it to `~/.local/share/fonts`, then refresh the font cache:
+
+```bash
+mkdir -p ~/.local/share/fonts
+fc-cache -f
+fc-list | grep -i blex
+```
+
+## 3. Install Ghostty
+
+```bash
+sudo apt install -y ghostty
+ghostty --version
+```
+
+Configuration: `~/.config/ghostty/config`
+
+## 4. Install Fish
 
 ```bash
 sudo apt install -y fish
 ```
 
-Create the Fish config and start Fish:
+Create the config and start Fish:
 
 ```bash
 mkdir -p ~/.config/fish
 touch ~/.config/fish/config.fish
 fish
+```
+
+Verify Fish:
+
+```fish
+fish --version
 ```
 
 Set Fish as the default shell:
@@ -38,43 +56,69 @@ Set Fish as the default shell:
 chsh -s "$(which fish)"
 ```
 
-Install tmux:
+Log out and back in to use Fish in new terminal sessions.
 
-```bash
-sudo apt install -y tmux
-```
+## 5. Install Fisher
 
-Install Fisher:
+Run inside Fish:
 
 ```fish
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source
 fisher install jorgebucaran/fisher
+fisher list
 ```
 
-Install Tide:
+## 6. Install Tide
+
+Run inside Fish:
 
 ```fish
 fisher install IlanCosman/tide@v6
+tide configure
 ```
 
-## Font
+Choose the BlexMono Nerd Font when Tide asks for a prompt font.
 
-[BlexMono Nerd Font](https://www.nerdfonts.com/) is planned for terminal prompts and icons.
+## 7. Install tmux
 
 ```bash
-fc-cache -f
+sudo apt install -y tmux
+tmux -V
+```
+
+Configuration: `~/.config/tmux/tmux.conf`
+
+## 8. Optional Tools
+
+Install only after the core setup is verified:
+
+| Tool | Purpose | Install |
+| --- | --- | --- |
+| [z for Fish](https://github.com/jethrokuan/z) | Directory jumping | `fisher install jethrokuan/z` |
+| [eza](https://github.com/eza-community/eza) | Modern `ls` | `sudo apt install eza` |
+| [fzf.fish](https://github.com/PatrickF1/fzf.fish) | Fuzzy finder | Install `fzf fd-find bat`, then `fisher install PatrickF1/fzf.fish` |
+| [ghq](https://github.com/x-motemen/ghq) | Repository organizer | Install Go, then `go install github.com/x-motemen/ghq@latest` |
+| [Neovim](https://neovim.io/doc/) | Text editor | Follow the official installation guide |
+| [LazyGit](https://github.com/jesseduffield/lazygit) | Git terminal interface | Follow the official installation guide |
+
+## 9. Verify the Setup
+
+```bash
+fish --version
+ghostty --version
+tmux -V
 fc-list | grep -i blex
 ```
 
-## Planned Tools
+Inside Fish:
 
-- [z for Fish](https://github.com/jethrokuan/z) — Directory jumping
-- [eza](https://github.com/eza-community/eza) — Modern `ls`
-- [fzf.fish](https://github.com/PatrickF1/fzf.fish) — Fuzzy finder
-- [ghq](https://github.com/x-motemen/ghq) — Repository organizer
+```fish
+fisher list
+type tide
+```
 
 ## Notes
 
 - Keep tokens, local paths, and machine-specific values out of Git.
-- Verify each tool before marking it as validated.
-- See the [terminal and shell roadmap](../docs/roadmap.md) for planned setup and verification steps.
+- Do not continue to the next step if the current tool fails verification.
+- See the [terminal and shell roadmap](../docs/roadmap.md) for the full planned tool list.
