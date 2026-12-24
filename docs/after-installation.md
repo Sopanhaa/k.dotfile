@@ -46,10 +46,11 @@ Add the Flathub app repository:
 ```bash
 sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
-Official Flatpak websites
-- Flatpak - Official website
-- Flatpak setup instructions for different Linux distributions
-- Flathub - Browse and install Linux applications
+### Official Flatpak websites
+
+- [Flatpak - Official website](https://flatpak.org/)
+- [Flatpak setup instructions for different Linux distributions](https://flatpak.org/setup/)
+- [Flathub - Browse and install Linux applications](https://flathub.org/)
 
 Installation instructions differ by distribution. Visit the official Flatpak setup page and select your Linux distribution.
 
