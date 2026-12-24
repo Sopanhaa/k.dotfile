@@ -39,31 +39,31 @@ See [terminal/README.md](terminal/README.md) for requirements, setup steps, and 
 - [Config terminal](terminal/README.md) 
 ## Hardware Setup NVIDIA Driver & PRIME
 
-**1. Check available NVIDIA drivers**
+**Check available NVIDIA drivers**
 
 ```bash
 ubuntu-drivers devices
 ```
 
-**2. Install recommended driver**
+**Install recommended driver**
 
 ```bash
 sudo ubuntu-drivers install
 ```
 
-**3. Configure NVIDIA PRIME (On-Demand)**
+**Configure NVIDIA PRIME (On-Demand)**
 
 ```bash
 sudo prime-select on-demand
 ```
 
-**4. Reboot the system**
+**Reboot the system**
 
 ```bash
 sudo reboot
 ```
 
-**5. Verify NVIDIA configuration**
+**Verify NVIDIA configuration**
 
 ```bash
 nvidia-smi
